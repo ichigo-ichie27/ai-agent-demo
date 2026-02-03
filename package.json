@@ -1,0 +1,21 @@
+{
+  "name": "ai-agent-mcp-demo",
+  "version": "1.0.0",
+  "description": "AI Agent with MCP server integration demo",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["ai", "agent", "mcp", "llm"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "dotenv": "^16.4.5",
+    "openai": "^4.73.0",
+    "mysql2": "^3.11.5"
+  }
+}
